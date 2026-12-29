@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06131F">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>文易查 · 激活密钥</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i class="orb orb-a"></i><i class="orb orb-b"></i><i class="orb orb-c"></i></div>
+<main class="shell" id="card">
+
+  <header class="top">
+    <img class="brand-logo" src="assets/logo.png" width="56" height="56" alt="文易查图标">
+    <div class="brand-text">
+      <div class="brand-line">
+        <h1 class="app-title">文易查</h1>
+        <span class="ver-pill">v1.0.6</span>
+      </div>
+      <p class="subtitle">文言实词虚词 · 教材古诗文 · 离线速查</p>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="使用方式">
+    <div class="hero-kicker"><i class="pulse-dot"></i>正版授权 · 一码一机 · 一次买断</div>
+    <h2 class="hero-title">把密钥领回手环</h2>
+    <p class="hero-sub">输入卡密和设备码，立即获取对应版本的 6 位激活密钥。</p>
+  </section>
+
+  <section class="versions" id="versions" aria-label="三个版本">
+    <div class="ver" data-ver="1">
+      <span class="ver-glow" aria-hidden="true"></span>
+      <div class="ver-head"><span class="ver-name">初中版</span><span class="ver-dot"></span></div>
+      <span class="ver-num">2000<small>字</small></span>
+      <span class="ver-tag">七至九年级 · 初中教材</span>
+    </div>
+    <div class="ver" data-ver="2">
+      <span class="ver-glow" aria-hidden="true"></span>
+      <div class="ver-head"><span class="ver-name">高中版</span><span class="ver-dot"></span></div>
+      <span class="ver-num">3500<small>字</small></span>
+      <span class="ver-tag">七至十二年级 · 高中教材</span>
+    </div>
+    <div class="ver" data-ver="3">
+      <span class="ver-glow" aria-hidden="true"></span>
+      <div class="ver-head"><span class="ver-name">专业版</span><span class="ver-dot"></span></div>
+      <span class="ver-num">10000<small>字</small></span>
+      <span class="ver-tag">大学 · 古籍全覆盖</span>
+    </div>
+  </section>
+
+  <form class="panel" id="form" novalidate autocomplete="off">
+    <div class="panel-head">
+      <span class="panel-title">兑换激活密钥</span>
+      <span class="lock-tag"><i class="lock-ico" aria-hidden="true"></i>安全校验</span>
+    </div>
+
+    <label class="cap" for="cdk">激活卡密</label>
+    <div class="field" id="f-cdk">
+      <span class="field-ico" aria-hidden="true">◆</span>
+      <input id="cdk" class="input mono" type="text" inputmode="text" enterkeyhint="next"
+             autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false"
+             maxlength="16" placeholder="WY-XXXX-XXXX" aria-label="激活卡密">
+    </div>
+    <p class="hint">购买后获得，格式 WY-XXXX-XXXX（字母大写，自动补横杠）</p>
+
+    <label class="cap" for="code">手环设备码</label>
+    <div class="field" id="f-code">
+      <span class="field-ico" aria-hidden="true">◈</span>
+      <input id="code" class="input mono code" type="text" inputmode="numeric" enterkeyhint="go"
+             autocomplete="off" autocorrect="off" spellcheck="false"
+             maxlength="6" placeholder="6 位数字" aria-label="设备码">
+    </div>
+    <p class="hint">打开手环「文易查」激活页，输入页面显示的 6 位数字（只含 2~9）</p>
+
+    <button class="btn" id="btn" type="submit">
+      <span class="btn-label">获取激活密钥</span>
+      <span class="btn-arrow" aria-hidden="true">→</span>
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </form>
+
+  <section class="out" id="out" aria-live="polite">
+    <div class="keywrap" id="keywrap" hidden>
+      <div class="keyhead">
+        <span class="keycap">你的激活密钥</span>
+        <span class="keyver" id="keyver"></span>
+      </div>
+      <div class="key" id="key"></div>
+      <div class="keyfoot">
+        <p class="keytip">回到手环激活页，用数字键盘依次输入<br>同一设备再次查看会显示原密钥</p>
+        <button class="copy" id="copy" type="button">复制密钥</button>
+      </div>
+    </div>
+    <div class="msg" id="msg" hidden></div>
+  </section>
+
+  <section class="trial" aria-label="试用说明">
+    <div class="trial-ico" aria-hidden="true">30</div>
+    <div class="trial-text">
+      <b>还没买卡密？先试用 30 分钟</b>
+      <span>手环激活页输入试用码 <strong class="mono">749638</strong>，每台设备限用一次。</span>
+    </div>
+  </section>
+
+  <section class="steps">
+    <h3>三步激活</h3>
+    <ol>
+      <li><span class="n">1</span><div><b>记下设备码</b><small>手环「文易查」激活页显示的 6 位数字</small></div></li>
+      <li><span class="n">2</span><div><b>兑换密钥</b><small>在本页输入卡密与设备码，点「获取激活密钥」</small></div></li>
+      <li><span class="n">3</span><div><b>手环输入</b><small>回到手环用数字键盘输入 6 位密钥，立即解锁对应版本</small></div></li>
+    </ol>
+  </section>
+
+  <nav class="buy" aria-label="购买">
+    <a class="buy-link" id="buy" href="#" target="_blank" rel="noopener noreferrer">
+      <span class="buy-heart" aria-hidden="true">♥</span>
+      <span><b>没有卡密？前往爱发电购买</b><small>生命的柚子 · 正版支持</small></span>
+      <span class="buy-arrow" aria-hidden="true">↗</span>
+    </a>
+  </nav>
+
+  <footer class="foot">
+    <p class="devices">支持机型：小米手环 9 / 10 / 11 / 9 Pro / 10 Pro</p>
+    <p class="fine">一张卡密绑定一台设备 · 密钥与激活状态保存在手环本地</p>
+    <p class="copy2">© 生命的柚子 · 原创作品，请支持正版</p>
+  </footer>
+
+</main>
+
+<div class="toast" id="toast" aria-hidden="true">已复制</div>
+
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/guard.js"></script>
+</body>
+</html>
